@@ -1,0 +1,223 @@
+export const translations = {
+  id: {
+    nav: {
+      home: "Beranda",
+      about: "Tentang",
+      portfolio: "Portofolio",
+      contact: "Kontak",
+    },
+    welcome: {
+      line1: "Selamat Datang di",
+      line2: "Website Portofolio",
+    },
+    hero: {
+      badge: 'UPN "Veteran" Yogyakarta',
+      headlineWords: [
+        "Mahasiswa Sistem Informasi",
+        "Analisis Data & BI",
+        "Analisis Spasial (GIS)",
+        "Pengembangan Web & Mobile",
+      ],
+      description:
+        'Mahasiswa Sistem Informasi di UPN "Veteran" Yogyakarta. Saya mengolah data, memetakan persoalan spasial dengan GIS, dan membangun aplikasi web maupun mobile.',
+      ctaProjects: "Proyek",
+      ctaContact: "Kontak",
+    },
+    about: {
+      heading: "Tentang Saya",
+      subtitle: "Bringing your ideas to digital life",
+      greeting: "Halo, saya",
+      bio: 'Saya mahasiswa Program Studi Sistem Informasi di Universitas Pembangunan Nasional "Veteran" Yogyakarta. Fokus saya mencakup pengolahan data, analisis spasial (GIS), pengembangan aplikasi web dan mobile, serta tata kelola TI. Dalam berbagai proyek, saya terbiasa menerjemahkan kebutuhan bisnis dan data mentah menjadi sistem informasi serta visualisasi yang mudah dibaca dan dipakai untuk mengambil keputusan.',
+      quote:
+        "Data mentah baru berguna saat bisa dibaca dengan jelas dan membantu orang mengambil keputusan di lapangan.",
+      previewCv: "Preview CV",
+      viewProjects: "Lihat Proyek",
+      cvModalTitle: "Preview CV",
+      openInDrive: "Buka di Google Drive",
+      closeCvAria: "Tutup preview CV",
+      stats: {
+        projectsLabel: "Total Proyek",
+        projectsDesc: "Proyek data, GIS, web & mobile",
+        certsLabel: "Sertifikat",
+        certsDesc: "Sertifikasi & pelatihan",
+        toolsLabel: "Tech & Tools",
+        toolsDesc: "Data, GIS, dev & tata kelola TI",
+      },
+    },
+    portfolio: {
+      heading: "Portofolio",
+      subtitle:
+        "Kumpulan proyek, sertifikat, dan teknologi yang saya gunakan dalam pengolahan data, analisis spasial, dan pengembangan aplikasi.",
+      tabProjects: "Proyek",
+      tabCertificates: "Sertifikat",
+      tabTechStack: "Tech Stack",
+      seeMore: "Lihat Lebih Banyak",
+      seeLess: "Lihat Lebih Sedikit",
+      liveDemo: "Live Demo",
+      details: "Detail",
+      projectShowcase: "Showcase Proyek",
+      viewCertificate: "Lihat Sertifikat",
+      verifyCredential: "Verifikasi Kredensial",
+      emptyCertificatesTitle: "Sertifikat Segera Ditambahkan",
+      emptyCertificatesDesc:
+        "Belum ada sertifikat yang ditambahkan.",
+    },
+    projectDetail: {
+      back: "Kembali",
+      projectsBreadcrumb: "Proyek",
+      totalTech: "Total Teknologi",
+      keyFeaturesStat: "Fitur Utama",
+      liveDemo: "Live Demo",
+      github: "GitHub",
+      techUsed: "Teknologi yang Digunakan",
+      keyFeatures: "Fitur Utama",
+      notFoundTitle: "Proyek tidak ditemukan",
+      notFoundDesc:
+        "Proyek yang Anda cari tidak tersedia atau tautannya telah berubah.",
+      backHome: "Kembali ke Beranda",
+    },
+    contact: {
+      heading: "Hubungi Saya",
+      subtitle:
+        "Ingin berdiskusi soal proyek data, GIS, atau pengembangan aplikasi? Kirim pesan lewat formulir di bawah ini.",
+      formTitle: "Kirim Pesan",
+      formSubtitle:
+        "Silakan tinggalkan pertanyaan, masukan, atau tawaran kolaborasi.",
+      namePlaceholder: "Nama Anda",
+      emailPlaceholder: "Email Anda",
+      messagePlaceholder: "Pesan Anda",
+      sendBtn: "Kirim Pesan",
+      sendingBtn: "Mengirim...",
+      connectTitle: "Terhubung Dengan Saya",
+      ecosystemTitle: "Ekosistem Tech & Tools",
+      ecosystemSubtitle:
+        "Teknologi yang saya gunakan untuk pengolahan data, analisis spasial GIS, dan pengembangan aplikasi.",
+      swalSendingTitle: "Mengirim Pesan...",
+      swalSendingText: "Mohon tunggu sebentar.",
+      swalSuccessTitle: "Berhasil!",
+      swalSuccessText: "Pesan Anda sudah terkirim.",
+      swalErrorTitle: "Gagal!",
+      swalErrorText:
+        "Terjadi kesalahan saat mengirim pesan. Silakan coba lagi nanti.",
+    },
+    footer: {
+      rights: "All Rights Reserved.",
+    },
+    notFound: {
+      title: "Halaman Tidak Ditemukan",
+      desc: "Halaman yang Anda cari mungkin telah dipindahkan, dihapus, atau tidak tersedia.",
+      back: "Kembali",
+      home: "Beranda",
+    },
+  },
+  en: {
+    nav: {
+      home: "Home",
+      about: "About",
+      portfolio: "Portfolio",
+      contact: "Contact",
+    },
+    welcome: {
+      line1: "Welcome To My",
+      line2: "Portfolio Website",
+    },
+    hero: {
+      badge: 'UPN "Veteran" Yogyakarta',
+      headlineWords: [
+        "Information Systems Student",
+        "Data Analytics & BI",
+        "Spatial Analysis (GIS)",
+        "Web & Mobile Development",
+      ],
+      description:
+        'Information Systems undergraduate at UPN "Veteran" Yogyakarta. I turn raw data into clear insights, map spatial problems with GIS, and build practical web and mobile apps.',
+      ctaProjects: "Projects",
+      ctaContact: "Contact",
+    },
+    about: {
+      heading: "About Me",
+      subtitle: "Bringing your ideas to digital life",
+      greeting: "Hi, I'm",
+      bio: 'I study Information Systems at Universitas Pembangunan Nasional "Veteran" Yogyakarta, focusing on data processing, GIS spatial analysis, web and mobile app development, and IT governance. Across my projects, I translate business needs and raw data into structured systems and clear visual tools for decision-making.',
+      quote:
+        "Raw data only becomes useful when people can read it clearly and act on it in the field.",
+      previewCv: "Preview CV",
+      viewProjects: "View Projects",
+      cvModalTitle: "CV Preview",
+      openInDrive: "Open in Google Drive",
+      closeCvAria: "Close CV preview",
+      stats: {
+        projectsLabel: "Total Projects",
+        projectsDesc: "Data, GIS, web & mobile builds",
+        certsLabel: "Certificates",
+        certsDesc: "Verified courses & credentials",
+        toolsLabel: "Tech & Tools",
+        toolsDesc: "Data, GIS, dev & IT governance",
+      },
+    },
+    portfolio: {
+      heading: "Portfolio Showcase",
+      subtitle:
+        "Selected projects, credentials, and tools I work with across data analytics, spatial mapping, and software development.",
+      tabProjects: "Projects",
+      tabCertificates: "Certificates",
+      tabTechStack: "Tech Stack",
+      seeMore: "See More",
+      seeLess: "See Less",
+      liveDemo: "Live Demo",
+      details: "Details",
+      projectShowcase: "Project Showcase",
+      viewCertificate: "View Certificate",
+      verifyCredential: "Verify Credential",
+      emptyCertificatesTitle: "Certificates Coming Soon",
+      emptyCertificatesDesc: "No certificates have been added yet.",
+    },
+    projectDetail: {
+      back: "Back",
+      projectsBreadcrumb: "Projects",
+      totalTech: "Technologies",
+      keyFeaturesStat: "Key Features",
+      liveDemo: "Live Demo",
+      github: "GitHub",
+      techUsed: "Technologies Used",
+      keyFeatures: "Key Features",
+      notFoundTitle: "Project not found",
+      notFoundDesc:
+        "The project you are looking for is unavailable or its link has changed.",
+      backHome: "Back to Home",
+    },
+    contact: {
+      heading: "Get in Touch",
+      subtitle:
+        "Want to discuss a data, GIS, or app development project? Drop me a message using the form below.",
+      formTitle: "Send a Message",
+      formSubtitle:
+        "Feel free to share questions, feedback, or collaboration ideas.",
+      namePlaceholder: "Your Name",
+      emailPlaceholder: "Your Email",
+      messagePlaceholder: "Your Message",
+      sendBtn: "Send Message",
+      sendingBtn: "Sending...",
+      connectTitle: "Connect With Me",
+      ecosystemTitle: "Tech & Tools Ecosystem",
+      ecosystemSubtitle:
+        "Core technologies I use for data analytics, GIS mapping, and application development.",
+      swalSendingTitle: "Sending Message...",
+      swalSendingText: "Please wait a moment.",
+      swalSuccessTitle: "Sent!",
+      swalSuccessText: "Your message has been delivered.",
+      swalErrorTitle: "Failed!",
+      swalErrorText:
+        "Something went wrong while sending your message. Please try again later.",
+    },
+    footer: {
+      rights: "All Rights Reserved.",
+    },
+    notFound: {
+      title: "Page Not Found",
+      desc: "The page you are looking for may have been moved, removed, or is unavailable.",
+      back: "Go Back",
+      home: "Home",
+    },
+  },
+};

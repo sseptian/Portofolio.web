@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Basic -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- Theme Bootstrap (prevents flash of wrong theme before hydration) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var theme = saved === "light" || saved === "dark" ? saved : "dark";
+        var root = document.documentElement;
+        if (theme === "dark") {
+          root.classList.add("dark");
+        } else {
+          root.classList.remove("dark");
+        }
+        root.style.colorScheme = theme;
+        var savedLang = localStorage.getItem("language");
+        if (savedLang === "en" || savedLang === "id") {
+          root.lang = savedLang;
+        }
+      } catch (e) {
+        document.documentElement.classList.add("dark");
+      }
+    })();
+  </script>
+
+  <!-- Preload Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    rel="preload"
+    as="style"
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    onload="this.onload=null;this.rel='stylesheet'"
+  >
+
+  <noscript>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    >
+  </noscript>
+
+  <!-- SEO Utama -->
+  <title>Septian Ambara Jati | Information Systems Student</title>
+  <meta name="description" content="Portofolio pribadi Septian Ambara Jati, mahasiswa Sistem Informasi di Universitas Pembangunan Nasional 'Veteran' Yogyakarta. Fokus pada Data Analytics, GIS, serta pengembangan aplikasi web dan mobile." />
+  <meta name="keywords" content="Septian Ambara Jati, Sistem Informasi, UPN Veteran Yogyakarta, Data Analytics, GIS, QGIS, Flutter, Portofolio" />
+  <meta name="author" content="Septian Ambara Jati" />
+  <meta name="robots" content="index, follow" />
+
+  <link rel="canonical" href="https://sseptian.is-a.dev/" />
+
+  <!-- Theme / PWA -->
+  <meta name="theme-color" content="#020817" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+  <!-- Open Graph (LinkedIn, WhatsApp, Facebook) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="Septian Ambara Jati Portfolio" />
+  <meta property="og:url" content="https://sseptian.is-a.dev/" />
+  <meta property="og:title" content="Septian Ambara Jati | Information Systems Student" />
+  <meta property="og:description" content="Portofolio Septian Ambara Jati, mahasiswa Sistem Informasi UPN Veteran Yogyakarta. Fokus pada Data Analytics, GIS, dan Web & Mobile App Development." />
+  <meta property="og:image" content="https://sseptian.is-a.dev/og-image.jpg" />
+  <meta property="og:image:secure_url" content="https://sseptian.is-a.dev/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="2400" />
+  <meta property="og:image:height" content="1260" />
+  <meta property="og:image:alt" content="Portofolio Septian Ambara Jati - Information Systems Student" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://sseptian.is-a.dev/" />
+  <meta name="twitter:title" content="Septian Ambara Jati | Information Systems Student" />
+  <meta name="twitter:description" content="Portofolio Septian Ambara Jati, mahasiswa Sistem Informasi UPN Veteran Yogyakarta. Fokus pada Data Analytics, GIS, dan Web & Mobile App Development." />
+  <meta name="twitter:image" content="https://sseptian.is-a.dev/og-image.jpg" />
+  <meta name="twitter:image:alt" content="Portofolio Septian Ambara Jati - Information Systems Student" />
+
+  <!-- Structured Data: Person -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Septian Ambara Jati",
+    "url": "https://sseptian.is-a.dev/",
+    "image": "https://sseptian.is-a.dev/og-image.jpg",
+    "jobTitle": "Information Systems Student | Data Analytics, GIS & App Development",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Universitas Pembangunan Nasional \"Veteran\" Yogyakarta"
+    },
+    "email": "mailto:septian.ambarajati@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/septian-ambara/",
+      "https://github.com/sseptian"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Konten teks untuk crawler -->
+  <header style="display:none">
+    <h1>Septian Ambara Jati</h1>
+    <p>
+      Mahasiswa Program Studi Sistem Informasi di Universitas Pembangunan Nasional "Veteran" Yogyakarta yang berfokus pada pengolahan data, analisis spasial (GIS), pengembangan aplikasi web dan mobile, serta tata kelola TI.
+    </p>
+  </header>
+
+  <!-- Root React -->
+  <div id="root"></div>
+
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

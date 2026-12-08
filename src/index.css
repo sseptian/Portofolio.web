@@ -1,0 +1,181 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-ground: #f8fafc;
+  --foreground: #0f172a;
+  --accent-primary: #2563eb;
+  --accent-secondary: #0284c7;
+  --surface-card: rgba(255, 255, 255, 0.88);
+  --surface-modal: #ffffff;
+  --border-subtle: rgba(37, 99, 235, 0.16);
+  --tab-text: #475569;
+  --tab-hover-bg: rgba(37, 99, 235, 0.08);
+  --tab-selected-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.14), rgba(14, 165, 233, 0.16));
+  --tab-selected-text: #0f172a;
+  --tab-selected-icon: #2563eb;
+  --grid-line: rgba(37, 99, 235, 0.07);
+}
+
+.dark {
+  --bg-ground: #020817;
+  --foreground: #f8fafc;
+  --accent-primary: #3b82f6;
+  --accent-secondary: #38bdf8;
+  --surface-card: rgba(15, 23, 42, 0.72);
+  --surface-modal: #071226;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --tab-text: #94a3b8;
+  --tab-hover-bg: rgba(59, 130, 246, 0.14);
+  --tab-selected-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.24), rgba(14, 165, 233, 0.22));
+  --tab-selected-text: #ffffff;
+  --tab-selected-icon: #38bdf8;
+  --grid-line: rgba(79, 79, 79, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", system-ui, sans-serif;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(37, 99, 235, 0.35) rgba(226, 232, 240, 0.6);
+}
+
+.dark * {
+  scrollbar-color: rgba(37, 99, 235, 0.35) rgba(2, 8, 23, 0.5);
+}
+
+html,
+body {
+  overflow-x: hidden;
+  background: var(--bg-ground);
+  color: var(--foreground);
+  scroll-behavior: smooth !important;
+}
+
+/* Magic UI AnimatedThemeToggler View Transitions */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+[data-magicui-theme-vt="active"]::view-transition-new(root) {
+  clip-path: var(--magicui-theme-vt-clip-from);
+}
+
+@keyframes blob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.animate-blob {
+  animation: blob 8s infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(241, 245, 249, 0.7);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(37, 99, 235, 0.12);
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: rgba(2, 8, 23, 0.5);
+  border: 1px solid rgba(37, 99, 235, 0.14);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(37, 99, 235, 0.35);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow:
+    inset 0 0 20px rgba(56, 189, 248, 0.2),
+    0 0 10px rgba(37, 99, 235, 0.25);
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(37, 99, 235, 0.55);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  box-shadow:
+    inset 0 0 30px rgba(56, 189, 248, 0.3),
+    0 0 15px rgba(37, 99, 235, 0.35);
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: rgba(37, 99, 235, 0.65);
+  border: 1px solid rgba(56, 189, 248, 0.45);
+}
+
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+[data-aos] {
+  will-change: transform, opacity !important;
+}
+
+@keyframes shine {
+  from {
+    left: -100%;
+  }
+  to {
+    left: 200%;
+  }
+}
+
+.animate-shine {
+  animation: shine 1.5s ease-in-out infinite;
+}
+
+@keyframes orbit {
+  0% {
+    transform: rotate(calc(var(--angle) * 1deg))
+      translateY(calc(var(--radius) * 1px))
+      rotate(calc(var(--angle) * -1deg));
+  }
+  100% {
+    transform: rotate(calc(var(--angle) * 1deg + 360deg))
+      translateY(calc(var(--radius) * 1px))
+      rotate(calc((var(--angle) * -1deg) - 360deg));
+  }
+}
+
+.animate-orbit {
+  animation: orbit calc(var(--duration) * 1s) linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit {
+    animation: none;
+    transform: rotate(calc(var(--angle) * 1deg))
+      translateY(calc(var(--radius) * 1px))
+      rotate(calc(var(--angle) * -1deg));
+  }
+}
