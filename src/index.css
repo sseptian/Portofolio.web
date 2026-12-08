@@ -39,7 +39,6 @@
   padding: 0;
   box-sizing: border-box;
   font-family: "Poppins", system-ui, sans-serif;
-  scroll-behavior: smooth;
   scrollbar-width: thin;
   scrollbar-color: rgba(37, 99, 235, 0.35) rgba(226, 232, 240, 0.6);
 }
@@ -53,7 +52,6 @@ body {
   overflow-x: hidden;
   background: var(--bg-ground);
   color: var(--foreground);
-  scroll-behavior: smooth !important;
 }
 
 /* Magic UI AnimatedThemeToggler View Transitions */

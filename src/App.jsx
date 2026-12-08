@@ -10,6 +10,7 @@ import SmoothCursor from "./components/ui/SmoothCursor";
 import { AnimatePresence } from "framer-motion";
 import Footer from "./components/Footer";
 import { LanguageProvider } from "./context/LanguageContext";
+import SmoothScroll from "./components/SmoothScroll";
 
 const Portofolio = lazy(() => import("./Pages/Portofolio"));
 const ContactPage = lazy(() => import("./Pages/Contact"));
@@ -65,28 +66,30 @@ function App() {
           <AnimatedBackground />
         </div>
         <BrowserRouter>
-          <Routes>
-            <Route
-              path="/"
-              element={
-                <LandingPage
-                  showWelcome={showWelcome}
-                  setShowWelcome={setShowWelcome}
-                />
-              }
-            />
+          <SmoothScroll paused={showWelcome}>
+            <Routes>
+              <Route
+                path="/"
+                element={
+                  <LandingPage
+                    showWelcome={showWelcome}
+                    setShowWelcome={setShowWelcome}
+                  />
+                }
+              />
 
-            <Route path="/project/:slug" element={<ProjectPageLayout />} />
+              <Route path="/project/:slug" element={<ProjectPageLayout />} />
 
-            <Route
-              path="*"
-              element={
-                <Suspense fallback={null}>
-                  <NotFoundPage />
-                </Suspense>
-              }
-            />
-          </Routes>
+              <Route
+                path="*"
+                element={
+                  <Suspense fallback={null}>
+                    <NotFoundPage />
+                  </Suspense>
+                }
+              />
+            </Routes>
+          </SmoothScroll>
         </BrowserRouter>
       </LanguageProvider>
     </HelmetProvider>

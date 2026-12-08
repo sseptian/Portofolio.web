@@ -4,12 +4,14 @@ import { profile } from "../data/profile";
 import AnimatedThemeToggler from "./ui/AnimatedThemeToggler";
 import LanguageToggle from "./ui/LanguageToggle";
 import { useLanguage } from "../context/LanguageContext";
+import { useSmoothScroll } from "./SmoothScroll";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [activeSection, setActiveSection] = useState("Home");
   const { t } = useLanguage();
+  const lenis = useSmoothScroll();
 
   const navItems = [
     { href: "#Home", label: t.nav.home },
@@ -55,20 +57,31 @@ const Navbar = () => {
   useEffect(() => {
     if (isOpen) {
       document.body.style.overflow = "hidden";
+      lenis?.stop();
     } else {
-      document.body.style.overflow = "unset";
+      document.body.style.overflow = "";
+      lenis?.start();
     }
-  }, [isOpen]);
+
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [isOpen, lenis]);
 
   const scrollToSection = (e, href) => {
     e.preventDefault();
     const section = document.querySelector(href);
     if (section) {
-      const top = section.offsetTop - 100;
-      window.scrollTo({
-        top: top,
-        behavior: "smooth",
-      });
+      if (lenis) {
+        lenis.start();
+        lenis.scrollTo(section, { offset: -100 });
+      } else {
+        const top = section.offsetTop - 100;
+        window.scrollTo({
+          top: top,
+          behavior: "smooth",
+        });
+      }
     }
     setIsOpen(false);
   };
